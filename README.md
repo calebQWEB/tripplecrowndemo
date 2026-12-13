@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Triple Crown College
 
-## Getting Started
+A JavaScript-only Next.js App Router site styled with Tailwind CSS. The current
+site includes a college homepage, About page, Academics page, News & Events
+page, Contact page, admissions page and a non-production parent portal preview.
 
-First, run the development server:
+## Getting started
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the site.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Project structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```text
+src/
+  app/
+    about/
+      page.js       # About route
+    academics/
+      page.js       # Academics route
+    contact/
+      page.js       # Contact route
+    admissions/
+      page.js       # Admissions route
+    news/
+      page.js       # News & Events route
+    parent-portal/
+      page.js       # Parent portal preview
+    globals.css     # Tailwind import and shared design tokens
+    layout.js       # Root layout and site metadata
+    page.js         # Homepage
+  components/
+    enquiry-form.js # WhatsApp enquiry form
+    contact-form.js # Local email-draft contact form
+    parent-portal-demo.js # Local-only sample dashboard
+    news-stories.js # Filterable news cards
+    site-footer.js  # Shared footer
+    site-header.js  # Responsive shared navigation
+```
 
-## Learn More
+## Available scripts
 
-To learn more about Next.js, take a look at the following resources:
+- `npm run dev` — start the development server
+- `npm run lint` — run ESLint
+- `npm run build` — create a production build
+- `npm run start` — serve the production build
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Admission dates, fees and some policy details are presented as to-be-confirmed
+information. The parent portal uses sample data only and has no authentication,
+payment or download backend. The enquiry form opens a prefilled WhatsApp
+message; it does not store or submit data to the site.
