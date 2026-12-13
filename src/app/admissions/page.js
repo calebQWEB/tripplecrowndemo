@@ -167,7 +167,7 @@ export default function AdmissionsPage() {
             <SectionTitle
               description="We aim to share clear fee information with every family."
               eyebrow="Fees"
-              title="Clear, upfront fees"
+              title="Tuition and fees"
             />
             <div className="overflow-x-auto rounded-xl border border-line bg-white">
               <table className="w-full min-w-[560px] border-collapse text-left text-sm">
